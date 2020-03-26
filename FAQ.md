@@ -23,3 +23,5 @@ A: https://github.com/710leo/urlooker/blob/master/sql/schema.sql
 #### Q:strconv.ParseInt: parsing "user": invalid syntax 创建团队报这个错
 A: 这个是前端兼容问题，暂时不好解决，换个浏览器即可
 
+#### Q:上报到Nightingale之后，看不到监控图
+A: 首先确定上报开关已打开，如果web模块没有报错，到Nightingale系统，[监控对象]-[全部对象]下面，看看是否有新增加的监控对象
